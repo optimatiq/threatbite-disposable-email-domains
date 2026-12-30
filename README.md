@@ -4,7 +4,7 @@ A daily-updated list of domains used by disposable / temporary mailbox providers
 metadata most public lists lack: when each domain was first and last seen, its mail-server
 ASN, DNS records and registration date.
 
-Maintained by [ThreatBite](https://threatbite.com/), the identity-signal API behind it.
+Maintained by [ThreatBite](https://threatbite.com/), an identity-signal API by [Optimatiq](https://optimatiq.com/).
 
 [![Domains](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Foptimatiq%2Fthreatbite-disposable-email-domains%2Fmain%2Fmeta.json&query=%24.row_count&label=domains)](meta.json)
 [![Built](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Foptimatiq%2Fthreatbite-disposable-email-domains%2Fmain%2Fmeta.json&query=%24.generated_at&label=built)](meta.json)
@@ -122,5 +122,6 @@ This list is 14 days behind by design. The same data with hours of lag — plus 
 provider detection, phone-number checks and a JSON API — is the **ThreatBite API**:
 
 - website: https://threatbite.com/
+- company: https://optimatiq.com/
 - on RapidAPI: https://rapidapi.com/optimatiq-optimatiq/api/threatbite-phone-number-validation-optimatiq — free tier, 500 requests/day
 - direct access or bulk feeds: [contact@optimatiq.com](mailto:contact@optimatiq.com)
