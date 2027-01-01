@@ -9,6 +9,16 @@ Maintained by [ThreatBite](https://threatbite.com/), an identity-signal API by [
 [![Domains](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Foptimatiq%2Fthreatbite-disposable-email-domains%2Fmain%2Fmeta.json&query=%24.row_count&label=domains)](meta.json)
 [![Built](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Foptimatiq%2Fthreatbite-disposable-email-domains%2Fmain%2Fmeta.json&query=%24.generated_at&label=built)](meta.json)
 
+## Fresher data
+
+This list is 14 days behind by design. The same data with hours of lag — plus free-mail
+provider detection, phone-number checks and a JSON API — is the **ThreatBite API**:
+
+- website: https://threatbite.com/
+- company: https://optimatiq.com/
+- on RapidAPI: https://rapidapi.com/optimatiq-optimatiq/api/threatbite-phone-number-validation-optimatiq — free tier, 500 requests/day
+- direct access or bulk feeds: [contact@optimatiq.com](mailto:contact@optimatiq.com)
+
 ## Files
 
 | File | What it is | Use it when |
@@ -115,16 +125,6 @@ A legitimate domain on the list? Open an issue with the
 [false-positive template](../../issues/new?template=false-positive.md): the domain and what it
 actually hosts. We check and answer within seven business days; a confirmed false positive is
 gone with the next daily build.
-
-## Fresher data
-
-This list is 14 days behind by design. The same data with hours of lag — plus free-mail
-provider detection, phone-number checks and a JSON API — is the **ThreatBite API**:
-
-- website: https://threatbite.com/
-- company: https://optimatiq.com/
-- on RapidAPI: https://rapidapi.com/optimatiq-optimatiq/api/threatbite-phone-number-validation-optimatiq — free tier, 500 requests/day
-- direct access or bulk feeds: [contact@optimatiq.com](mailto:contact@optimatiq.com)
 
 ## Licence
 
