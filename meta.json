@@ -1,20 +1,20 @@
 {
   "feed": "disposable-email-domains",
-  "generated_at": "2027-01-01T17:19:53",
+  "generated_at": "2027-01-01T23:58:50",
   "build_date": "2027-01-01",
   "first_seen_until": "2026-12-17",
   "last_seen_since": "2026-01-01",
-  "row_count": 31609,
-  "added": 31609,
+  "row_count": 31612,
+  "added": 3,
   "removed": 0,
   "files": {
     "domains.txt": {
-      "bytes": 461760,
-      "sha256": "35ccab37c63f9b26c05e741b1441f0bd690d27b357d480064aa19b2d73fcdd1b"
+      "bytes": 461799,
+      "sha256": "80b72615362fb1a839e64dce120f7ed6aae104076f437ac1509bbe0acd12f2e4"
     },
     "domains.csv": {
-      "bytes": 4078258,
-      "sha256": "b1b22563ae93e3e85ab4cf397395931a19d4cb9de0e879accc46f6f83339f812"
+      "bytes": 4078635,
+      "sha256": "4c5705900c39c2cfac777c68ab0f9ecfb66890c8fbe2a8e0d48460d4f8693d83"
     }
   }
 }
